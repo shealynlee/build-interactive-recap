@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="WAIC 2026 参展商全景：行业分布、场馆热度与 963 家展商检索。">
+    <title>WAIC 2026 · 展商详情</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="data/waic2026.js"></script>
+    <script defer src="data/china-geo.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="detail-mode" data-section="landscape">
+    <div class="progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand-mark">W</span>
+        <span>WAIC <b>2026</b></span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="index.html">首页</a>
+        <a href="details.html?section=landscape">行业版图</a>
+        <a href="cities.html">城市图谱</a>
+        <a href="capital.html">资本流向</a>
+        <a href="maturity.html">融资阶梯</a>
+        <a href="details.html?section=directory">展商名录</a>
+      </nav>
+      <span class="data-stamp">DATA / 07.2026</span>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WORLD ARTIFICIAL INTELLIGENCE CONFERENCE</p>
+          <h1>看见<br><em>AI 产业</em><br>在场。</h1>
+          <p class="lede">从大模型、算力芯片到具身智能，探索 WAIC 2026 的展商结构与产业重心。</p>
+          <a class="text-link" href="#directory">开始探索 <span>↘</span></a>
+        </div>
+        <div class="hero-orbit" aria-label="963 家展商">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="hero-number"><strong data-count="963">0</strong><span>参展机构</span></div>
+          <span class="satellite s1">8 大行业</span>
+          <span class="satellite s2">39 细分领域</span>
+          <span class="satellite s3">4 主要场馆</span>
+        </div>
+        <div class="hero-foot">
+          <span>SHANGHAI · CHINA</span>
+          <span>EXHIBITOR LANDSCAPE</span>
+          <span>SCROLL TO MAP ↓</span>
+        </div>
+      </section>
+
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>大模型与生成式 AI　·　AI 技术与算法　·　算力芯片基础设施　·　机器人与智能硬件　·　行业 AI 应用　·　</span>
+          <span>大模型与生成式 AI　·　AI 技术与算法　·　算力芯片基础设施　·　机器人与智能硬件　·　行业 AI 应用　·　</span>
+          <span>大模型与生成式 AI　·　AI 技术与算法　·　算力芯片基础设施　·　机器人与智能硬件　·　行业 AI 应用　·　</span>
+          <span>大模型与生成式 AI　·　AI 技术与算法　·　算力芯片基础设施　·　机器人与智能硬件　·　行业 AI 应用　·　</span>
+        </div>
+      </section>
+
+      <section class="section landscape" id="landscape">
+        <div class="section-intro">
+          <p class="section-index">INDUSTRY LANDSCAPE</p>
+          <div>
+            <h2>产业重心，<br>落在“身体”与“底座”。</h2>
+            <p>机器人与智能硬件、算力与芯片两大板块合计占全部展商的 <strong id="topShare">47.7%</strong>，构成会场最密集的技术地带。</p>
+          </div>
+        </div>
+        <div class="industry-maps" id="industryMaps" aria-label="八大行业版图与细分领域"></div>
+      </section>
+
+      <section class="section directory" id="directory">
+        <div class="directory-heading">
+          <p class="section-index">EXHIBITOR DIRECTORY</p>
+          <h2 id="directoryTitle">找到你想见的公司。</h2>
+          <p id="directoryDescription">按公司名、主营业务、投资方或展位号检索全部 963 家参展机构。</p>
+        </div>
+        <div class="filters">
+          <label class="search">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="搜索公司、技术、投资方或展位…" autocomplete="off">
+          </label>
+          <label>
+            <span>行业</span>
+            <select id="categoryFilter"><option value="">全部行业</option></select>
+          </label>
+          <label>
+            <span>细分领域</span>
+            <select id="subCategoryFilter"><option value="">全部细分领域</option></select>
+          </label>
+          <label>
+            <span>城市</span>
+            <select id="cityFilter"><option value="">全部城市</option></select>
+          </label>
+          <button id="clearFilters" type="button">重置筛选</button>
+        </div>
+        <div class="result-meta">
+          <p>当前显示 <strong id="resultCount">963</strong> 家</p>
+          <div class="view-toggle" aria-label="显示方式">
+            <button class="active" data-view="grid" aria-label="卡片视图">▦</button>
+            <button data-view="list" aria-label="列表视图">☷</button>
+          </div>
+        </div>
+        <div class="company-grid" id="companyGrid"></div>
+        <button class="load-more" id="loadMore" type="button">加载更多 <span>＋</span></button>
+        <div class="empty" id="emptyState" hidden>
+          <strong>没有匹配的展商</strong>
+          <p>试试缩短关键词，或清除行业和城市筛选。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="brand footer-brand"><span class="brand-mark">W</span><span>WAIC <b>2026</b></span></div>
+      <p>builder：李庆玲</p>
+      <p>数据来源：WAIC2026</p>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
+
+    <dialog id="companyDialog">
+      <button class="dialog-close" aria-label="关闭">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+  </body>
+</html>

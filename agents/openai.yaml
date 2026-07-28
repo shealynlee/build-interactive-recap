@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互式战报生成器"
+  short_description: "生成可换内容、配色和视觉主题的响应式 HTML 战报"
+  default_prompt: "Use $build-interactive-recap to turn my event materials into an editable, themed interactive HTML recap."

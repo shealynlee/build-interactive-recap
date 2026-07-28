@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Speaker image placeholder">
+  <rect width="800" height="450" fill="#17131a"/>
+  <circle cx="400" cy="175" r="80" fill="#af50ff" fill-opacity=".65"/>
+  <path d="M235 450c20-120 90-180 165-180s145 60 165 180z" fill="#e1bdff" fill-opacity=".34"/>
+  <text x="400" y="410" text-anchor="middle" fill="#f7f9fa" font-family="Arial, sans-serif" font-size="24">嘉宾照片</text>
+</svg>

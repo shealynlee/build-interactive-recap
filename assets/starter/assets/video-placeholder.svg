@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Video poster placeholder">
+  <rect width="1600" height="900" fill="#121114"/>
+  <circle cx="800" cy="450" r="95" fill="#af50ff"/>
+  <path d="m775 395 92 55-92 55z" fill="#090909"/>
+  <text x="800" y="620" text-anchor="middle" fill="#929096" font-family="Arial, sans-serif" font-size="30">替换为视频封面和 MP4 地址</text>
+</svg>

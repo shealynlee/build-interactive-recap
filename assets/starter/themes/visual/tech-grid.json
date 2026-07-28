@@ -1,0 +1,19 @@
+{
+  "name": "tech-grid",
+  "tokens": {
+    "font-body": "\"PingFang SC\", \"HarmonyOS Sans SC\", -apple-system, sans-serif",
+    "font-display": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"PingFang SC\", monospace",
+    "font-accent": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "font-mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "display-weight": "500",
+    "heading-weight": "600",
+    "max-width": "1320px",
+    "gutter": "clamp(18px, 4vw, 52px)",
+    "section-space": "clamp(64px, 8vw, 100px)",
+    "card-radius": "5px",
+    "small-radius": "3px",
+    "image-radius": "5px",
+    "card-padding": "22px",
+    "grid-opacity": "0.38"
+  }
+}

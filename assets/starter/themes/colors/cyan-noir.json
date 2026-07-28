@@ -1,0 +1,17 @@
+{
+  "name": "cyan-noir",
+  "tokens": {
+    "void": "#05090b",
+    "surface": "#0c1519",
+    "paper": "#effcff",
+    "soft": "#d7eef2",
+    "muted": "#809aa1",
+    "accent": "#2ce6f5",
+    "accent-text": "#83f5ff",
+    "accent-soft": "rgba(44, 230, 245, 0.22)",
+    "accent-ink": "#031012",
+    "hairline": "rgba(239, 252, 255, 0.21)",
+    "hairline-soft": "rgba(239, 252, 255, 0.09)",
+    "hero-overlay": "linear-gradient(180deg, rgba(5,9,11,.08), rgba(5,9,11,.42) 42%, rgba(5,9,11,.98))"
+  }
+}

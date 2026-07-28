@@ -1,0 +1,17 @@
+{
+  "name": "paper-red",
+  "tokens": {
+    "void": "#f3efe7",
+    "surface": "#fffaf2",
+    "paper": "#191714",
+    "soft": "#302c27",
+    "muted": "#746d64",
+    "accent": "#d7322d",
+    "accent-text": "#b51f1a",
+    "accent-soft": "rgba(215, 50, 45, 0.16)",
+    "accent-ink": "#ffffff",
+    "hairline": "rgba(25, 23, 20, 0.22)",
+    "hairline-soft": "rgba(25, 23, 20, 0.10)",
+    "hero-overlay": "linear-gradient(180deg, rgba(243,239,231,.04), rgba(243,239,231,.34) 35%, rgba(243,239,231,.96))"
+  }
+}

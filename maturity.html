@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="WAIC 2026 企业融资成熟度阶梯：按行业与城市观察资本阶段差异。">
+    <title>资本成熟度阶梯 · WAIC 2026</title>
+    <link rel="stylesheet" href="maturity.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/style.css">
+    <script defer src="data/waic2026.js"></script>
+    <script defer src="maturity.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="返回 WAIC 展商全景">
+        <span>W</span><strong>WAIC <b>2026</b></strong>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="index.html">首页</a>
+        <a href="details.html?section=landscape">行业版图</a>
+        <a href="cities.html">城市图谱</a>
+        <a href="capital.html">资本流向</a>
+        <a class="active" href="maturity.html">融资阶梯</a>
+        <a href="details.html?section=directory">展商名录</a>
+      </nav>
+      <p>DATA / 07.2026</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CAPITAL MATURITY LADDER</p>
+          <h1>资本成熟度，<br>不是一条直线。</h1>
+          <p>把 963 家 WAIC 参展机构放上同一座融资阶梯，看行业爆发速度、城市资本结构与技术路线的成熟度分野。</p>
+        </div>
+        <div class="hero-stats" id="heroStats" aria-label="融资成熟度核心数据"></div>
+      </section>
+
+      <section class="workspace" id="explore">
+        <header class="workspace-head">
+          <div>
+            <p class="section-no">MATURITY LANDSCAPE</p>
+            <h2>企业正站在哪一级？</h2>
+          </div>
+          <p>圆点代表企业，面积不表示融资金额。阶段依据公开融资描述归类，点击圆点查看原始信息。</p>
+        </header>
+
+        <div class="toolbar" aria-label="可视化控制">
+          <div class="segmented" id="dimensionTabs" role="group" aria-label="分析维度">
+            <button class="active" data-dimension="industry">按行业</button>
+            <button data-dimension="city">按城市</button>
+          </div>
+          <label class="select-wrap">
+            <span id="scopeLabel">行业范围</span>
+            <select id="scopeSelect" aria-label="筛选范围"></select>
+          </label>
+          <div class="segmented view-toggle" id="viewTabs" role="group" aria-label="图表视图">
+            <button class="active" data-view="ladder"><i class="ph ph-stairs" aria-hidden="true"></i> 阶梯</button>
+            <button data-view="river"><i class="ph ph-waves" aria-hidden="true"></i> 河流</button>
+          </div>
+          <button class="reset" id="resetButton"><i class="ph ph-arrow-counter-clockwise" aria-hidden="true"></i> 重置</button>
+        </div>
+
+        <div class="viz-shell">
+          <div class="viz-meta">
+            <p><span id="resultCount">0</span> 家企业</p>
+            <div class="legend" id="legend"></div>
+          </div>
+          <div id="chart" class="chart" aria-live="polite"></div>
+          <div class="tooltip" id="tooltip" role="status"></div>
+        </div>
+      </section>
+
+      <section class="listed-directory" id="listed-directory">
+        <header class="listed-directory-head">
+          <div>
+            <p class="section-no">LISTED EXHIBITOR DIRECTORY</p>
+            <h2>上市相关企业，<br>一页看全。</h2>
+          </div>
+          <p>可按行业、细分领域、城市和资本状态筛选；“母公司上市”不代表该参展主体独立上市。</p>
+        </header>
+        <div class="listed-filters">
+          <label class="listed-search"><span>⌕</span><input id="listedSearch" type="search" placeholder="搜索公司、业务或融资信息…" autocomplete="off"></label>
+          <label><span>行业</span><select id="listedIndustry"><option value="">全部行业</option></select></label>
+          <label><span>细分领域</span><select id="listedField"><option value="">全部细分领域</option></select></label>
+          <label><span>城市</span><select id="listedCity"><option value="">全部城市</option></select></label>
+          <label><span>资本状态</span><select id="listedStatus"><option value="">全部资本状态</option><option value="listed-direct">直接上市</option><option value="listed-parent">上市公司旗下</option></select></label>
+          <button id="listedReset" type="button">重置筛选</button>
+        </div>
+        <div class="listed-result-meta">当前显示 <strong id="listedResultCount">0</strong> 家</div>
+        <div class="listed-company-grid" id="listedCompanyGrid"></div>
+        <div class="listed-empty" id="listedEmpty" hidden><strong>没有匹配的公司</strong><p>试试缩短关键词，或重置筛选。</p></div>
+      </section>
+
+      <section class="method">
+        <div>
+          <p class="section-no">METHOD</p>
+          <h2>如何读这座阶梯</h2>
+        </div>
+        <div class="method-list">
+          <article><b>01</b><h3>六级归类</h3><p>未披露、天使/种子、A/B/C 及以上、战略融资、上市，按描述中可识别的最高阶段归类。</p></article>
+          <article><b>02</b><h3>不是估值排名</h3><p>阶梯反映资本阶段，不等同于企业规模、技术领先度或商业价值判断。</p></article>
+          <article><b>03</b><h3>样本边界</h3><p>仅覆盖 WAIC 2026 展商名录；同一企业多条参展记录会按企业名称合并。</p></article>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="companyDialog">
+      <button class="dialog-close" aria-label="关闭"><i class="ph ph-x"></i></button>
+      <div id="dialogBody"></div>
+    </dialog>
+
+    <footer>
+      <b>WAIC / CAPITAL MATURITY</b>
+      <p>数据来源：WAIC 2026 参展商信息 · 融资阶段为规则化归类结果</p>
+      <a href="#explore">回到图表 ↑</a>
+    </footer>
+  </body>
+</html>

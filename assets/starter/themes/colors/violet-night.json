@@ -1,0 +1,17 @@
+{
+  "name": "violet-night",
+  "tokens": {
+    "void": "#090909",
+    "surface": "#121114",
+    "paper": "#f7f9fa",
+    "soft": "#e7e5e9",
+    "muted": "#929096",
+    "accent": "#af50ff",
+    "accent-text": "#e1bdff",
+    "accent-soft": "rgba(175, 80, 255, 0.26)",
+    "accent-ink": "#090909",
+    "hairline": "rgba(247, 249, 250, 0.20)",
+    "hairline-soft": "rgba(247, 249, 250, 0.09)",
+    "hero-overlay": "linear-gradient(180deg, rgba(9,9,9,.12), rgba(9,9,9,.44) 40%, rgba(9,9,9,.96))"
+  }
+}

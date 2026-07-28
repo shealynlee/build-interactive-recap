@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Live image placeholder">
+  <rect width="800" height="450" fill="#0d0d0d"/>
+  <rect x="80" y="70" width="640" height="280" rx="12" fill="#252028"/>
+  <rect x="120" y="110" width="560" height="160" fill="#af50ff" fill-opacity=".3"/>
+  <g fill="#f7f9fa" fill-opacity=".22">
+    <circle cx="180" cy="345" r="48"/>
+    <circle cx="310" cy="345" r="48"/>
+    <circle cx="440" cy="345" r="48"/>
+    <circle cx="570" cy="345" r="48"/>
+  </g>
+</svg>

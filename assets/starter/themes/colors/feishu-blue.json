@@ -1,0 +1,17 @@
+{
+  "name": "feishu-blue",
+  "tokens": {
+    "void": "#07101f",
+    "surface": "#0d1b30",
+    "paper": "#f5f9ff",
+    "soft": "#dce8fb",
+    "muted": "#879ab8",
+    "accent": "#3370ff",
+    "accent-text": "#8eb5ff",
+    "accent-soft": "rgba(51, 112, 255, 0.30)",
+    "accent-ink": "#ffffff",
+    "hairline": "rgba(245, 249, 255, 0.20)",
+    "hairline-soft": "rgba(245, 249, 255, 0.09)",
+    "hero-overlay": "linear-gradient(180deg, rgba(7,16,31,.05), rgba(7,16,31,.44) 42%, rgba(7,16,31,.98))"
+  }
+}

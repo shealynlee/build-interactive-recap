@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="WAIC 2026 资本流向：观察投资机构与企业、赛道及城市之间的关联。">
+    <title>WAIC 2026 · 资本流向</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="data/waic2026.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="capital-mode">
+    <div class="progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand-mark">W</span>
+        <span>WAIC <b>2026</b></span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="index.html">首页</a>
+        <a href="details.html?section=landscape">行业版图</a>
+        <a href="cities.html">城市图谱</a>
+        <a class="active" href="capital.html">资本流向</a>
+        <a href="maturity.html">融资阶梯</a>
+        <a href="details.html?section=directory">展商名录</a>
+      </nav>
+      <span class="data-stamp">DATA / 07.2026</span>
+    </header>
+
+    <main id="top">
+      <section class="section capital-network-section" id="capital-network">
+        <div class="insight-heading capital-network-heading">
+          <p class="section-index">CAPITAL RELATIONSHIP</p>
+          <h2>资本流向，<br>也是产业选择。</h2>
+          <p>从“投资 / 股东信息”中识别关联企业达到 10 家及以上的机构，观察资本与企业、赛道及城市之间的连接。关系仅表示文本中出现投资或股东关联，不代表当前持股比例。</p>
+        </div>
+        <div class="capital-toolbar">
+          <div class="capital-investors" id="capitalInvestors" aria-label="选择投资机构"></div>
+          <div class="capital-view-toggle" role="group" aria-label="切换图表">
+            <button class="active" type="button" data-capital-view="network">关系网络</button>
+            <button type="button" data-capital-view="sankey">Sankey 流向</button>
+          </div>
+        </div>
+        <div class="capital-summary" id="capitalSummary" aria-live="polite"></div>
+        <div class="capital-chart" id="capitalChart" aria-label="资本关系网络图"></div>
+        <div class="capital-foot">
+          <span><i></i>投资机构</span><span><i></i>被投 / 关联企业</span><span><i></i>细分领域</span>
+          <small>节点与连线按当前选择动态更新；企业名称按数据表原文展示</small>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="brand footer-brand"><span class="brand-mark">W</span><span>WAIC <b>2026</b></span></div>
+      <p>投资机构、企业与赛道关系图谱</p>
+      <p>数据来源：WAIC2026</p>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
+
+    <dialog id="companyDialog">
+      <button class="dialog-close" aria-label="关闭">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+  </body>
+</html>

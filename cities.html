@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="WAIC 2026 城市图谱：观察 AI 企业的城市分布与重点城市产业结构。">
+    <title>WAIC 2026 · 城市图谱</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="data/waic2026.js"></script>
+    <script defer src="data/china-geo.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="city-mode">
+    <div class="progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand-mark">W</span>
+        <span>WAIC <b>2026</b></span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="index.html">首页</a>
+        <a href="details.html?section=landscape">行业版图</a>
+        <a class="active" href="cities.html">城市图谱</a>
+        <a href="capital.html">资本流向</a>
+        <a href="maturity.html">融资阶梯</a>
+        <a href="details.html?section=directory">展商名录</a>
+      </nav>
+      <span class="data-stamp">DATA / 07.2026</span>
+    </header>
+
+    <main id="top">
+      <section class="section geography" id="geography">
+        <div class="insight-heading">
+          <p class="section-index">GEOGRAPHIC DISTRIBUTION</p>
+          <h2>AI 公司，<br>正在这些城市聚集。</h2>
+          <p>基于企业注册地点绘制，气泡面积表示公司数量，可按行业筛选并点击城市查看构成。</p>
+        </div>
+        <div class="geo-toolbar">
+          <label><span>行业筛选</span><select id="geoCategoryFilter"><option value="">全部行业</option></select></label>
+          <p>地图内仅展示可定位的中国城市；海外与缺失地点单独计数。</p>
+        </div>
+        <div class="geo-layout">
+          <div class="china-map" id="chinaMap" aria-label="中国 AI 公司城市分布地图">
+            <svg id="chinaMapSvg" viewBox="0 0 1000 720" preserveAspectRatio="xMidYMin meet" role="img" aria-label="中国地图"></svg>
+            <div class="city-bubbles" id="cityBubbles"></div>
+            <div class="geo-summary" id="geoSummary"></div>
+          </div>
+          <aside class="geo-panel">
+            <div class="geo-city-detail" id="geoCityDetail"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section city-matrix-section" id="city-matrix">
+        <div class="insight-heading city-matrix-heading">
+          <p class="section-index">CITY × INDUSTRY MATRIX</p>
+          <h2>一座城市，<br>一张产业指纹。</h2>
+          <p>横向比较重点城市，纵向展开全部 39 个细分领域。切换“企业数量”与“城市内占比”，识别规模领先与结构偏科。</p>
+        </div>
+        <div class="matrix-toolbar" aria-label="矩阵显示控制">
+          <div class="matrix-metric" role="group" aria-label="颜色口径">
+            <button class="active" type="button" data-matrix-metric="count">企业数量</button>
+            <button type="button" data-matrix-metric="share">城市内占比</button>
+          </div>
+          <p id="matrixMetricNote">同一领域横向颜色越亮，企业数量越多；向上滑动查看其余领域。</p>
+        </div>
+        <div class="matrix-insights" id="matrixInsights" aria-label="城市产业结论"></div>
+        <div class="city-matrix-shell">
+          <div class="city-matrix" id="cityIndustryMatrix" aria-label="城市与 39 个细分领域热力矩阵"></div>
+        </div>
+        <div class="matrix-detail" id="matrixDetail" aria-live="polite"></div>
+        <div class="matrix-legend">
+          <span>低</span><i></i><span>高</span>
+          <small>颜色按当前口径归一化；点击任意城市或方格查看详情</small>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="brand footer-brand"><span class="brand-mark">W</span><span>WAIC <b>2026</b></span></div>
+      <p>AI 企业城市分布与产业指纹</p>
+      <p>数据来源：WAIC2026</p>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
+
+    <dialog id="companyDialog">
+      <button class="dialog-close" aria-label="关闭">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+  </body>
+</html>

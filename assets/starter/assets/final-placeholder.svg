@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Final image placeholder">
+  <defs>
+    <radialGradient id="r">
+      <stop stop-color="#af50ff"/>
+      <stop offset=".5" stop-color="#31143f"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#r)"/>
+  <path d="M0 760C400 540 670 900 1060 630c210-145 340-120 540-20v390H0z" fill="#f7f9fa" fill-opacity=".08"/>
+</svg>

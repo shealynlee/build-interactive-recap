@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" role="img" aria-label="Event badge placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop stop-color="#af50ff"/>
+      <stop offset="1" stop-color="#e1bdff"/>
+    </linearGradient>
+  </defs>
+  <rect width="220" height="150" rx="24" fill="#f7f9fa"/>
+  <path d="M34 44h152v62H34z" fill="url(#g)"/>
+  <text x="110" y="72" text-anchor="middle" fill="#090909" font-family="Arial, sans-serif" font-size="20" font-weight="800">AI 共创</text>
+  <text x="110" y="94" text-anchor="middle" fill="#090909" font-family="Arial, sans-serif" font-size="13">INTERACTIVE RECAP</text>
+</svg>

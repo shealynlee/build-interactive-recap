@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "title": "AI 共创大会 · 示例战报",
+    "description": "一份可独立编辑内容、切换配色和视觉主题的交互式活动战报。",
+    "lang": "zh-CN",
+    "footer": "由参与者共同创造 · 示例内容"
+  },
+  "nav": {
+    "brand": "AI 共创大会 · 战报",
+    "logo": "assets/logo-placeholder.svg",
+    "links": [
+      {
+        "label": "查看完整回放",
+        "url": "#video"
+      },
+      {
+        "label": "进入活动主页",
+        "url": "#next",
+        "primary": true
+      }
+    ]
+  },
+  "hero": {
+    "kicker": "AI 共创大会 · 北京 · 2026.07.25",
+    "titleLines": [
+      {
+        "text": "这场大会不只有观众：",
+        "emphasis": "不只有观众"
+      },
+      {
+        "text": "每个人都带着自己的作品上场",
+        "accent": "带着自己的作品上场"
+      }
+    ],
+    "subtitle": "从真实问题出发，现场组队、动手创造，并把成果留在网上继续生长。",
+    "image": "assets/hero-placeholder.svg",
+    "badge": "assets/badge-placeholder.svg"
+  },
+  "metrics": [
+    {
+      "value": "628",
+      "label": "位参与者"
+    },
+    {
+      "value": "211",
+      "label": "家公司"
+    },
+    {
+      "value": "44",
+      "label": "件现场作品"
+    },
+    {
+      "value": "95.8%",
+      "label": "满意度"
+    }
+  ],
+  "sections": [
+    {
+      "id": "voices",
+      "type": "quotes",
+      "number": "01",
+      "label": "他们自己说",
+      "title": "真正有说服力的，不是宣传语，而是参与者离场后的原话",
+      "lede": "将引用替换成真实反馈，并尽可能保留原帖链接。",
+      "items": [
+        {
+          "quote": "这是一场可以真正动手的活动，而不是只坐着听完一套 PPT。",
+          "attribution": "参与者 A · 社交平台"
+        },
+        {
+          "quote": "现场最有价值的部分，是看到不同背景的人如何把 AI 用进真实工作。",
+          "attribution": "参与者 B · 会后问卷"
+        },
+        {
+          "quote": "从想法到能被打开的作品，只用了一个下午。",
+          "attribution": "共创小组 C"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "type": "video",
+      "number": "02",
+      "label": "开场",
+      "title": "用一支短片建立整场活动的情绪",
+      "lede": "把 poster 和 src 替换为你的本地文件或 HTTPS 地址。",
+      "media": {
+        "poster": "assets/video-placeholder.svg",
+        "caption": "示例视频区域"
+      },
+      "links": [
+        {
+          "label": "查看完整回放",
+          "url": "#video"
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "type": "comparison",
+      "number": "03",
+      "label": "增长",
+      "title": "把变化放在同一把尺子上，读者才能一眼看懂",
+      "lede": "数值用于生成比例条，display 字段可用于显示带单位的文字。",
+      "leftLabel": "第一站",
+      "rightLabel": "第二站",
+      "items": [
+        {
+          "label": "到场人数",
+          "left": {
+            "value": 297,
+            "note": "第一站"
+          },
+          "right": {
+            "value": 628,
+            "note": "第二站"
+          }
+        },
+        {
+          "label": "报名人数",
+          "left": {
+            "value": 324
+          },
+          "right": {
+            "value": 1095,
+            "display": "1,095"
+          }
+        },
+        {
+          "label": "现场作品",
+          "left": {
+            "value": 24
+          },
+          "right": {
+            "value": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "type": "stats",
+      "number": "04",
+      "label": "到场的人",
+      "title": "先回答“他们是谁”，再展示更多细分数据",
+      "lede": "分组数据适合人群画像、行业分布、岗位构成和来源渠道。",
+      "groups": [
+        {
+          "title": "他们是谁",
+          "items": [
+            {
+              "label": "企业 AI 推行者",
+              "value": "257"
+            },
+            {
+              "label": "超级个体",
+              "value": "176"
+            },
+            {
+              "label": "产品与研发",
+              "value": "82"
+            }
+          ]
+        },
+        {
+          "title": "他们在做什么",
+          "items": [
+            {
+              "label": "业务负责人",
+              "value": "50"
+            },
+            {
+              "label": "产品经理",
+              "value": "46"
+            },
+            {
+              "label": "运营与市场",
+              "value": "43"
+            }
+          ]
+        }
+      ],
+      "chips": [
+        "人工智能",
+        "制造",
+        "教育",
+        "金融",
+        "营销",
+        "零售"
+      ]
+    },
+    {
+      "id": "speakers",
+      "type": "speakers",
+      "number": "05",
+      "label": "台上",
+      "title": "人物、主题、金句和资料入口放进同一张卡片",
+      "lede": "建议每位嘉宾使用一张肖像和一张现场照片。",
+      "items": [
+        {
+          "name": "嘉宾 A",
+          "role": "AI 产品负责人",
+          "topic": "如何让 Agent 真正进入工作流",
+          "quote": "效果不好时，先检查上下文，而不是先怀疑模型。",
+          "image": "assets/speaker-placeholder.svg",
+          "liveImage": "assets/live-placeholder.svg",
+          "links": [
+            {
+              "label": "看回放",
+              "url": "#video"
+            },
+            {
+              "label": "拿讲义",
+              "url": "#next"
+            }
+          ]
+        },
+        {
+          "name": "嘉宾 B",
+          "role": "独立开发者",
+          "topic": "一个人如何完成一支产品团队的工作",
+          "quote": "当工具足够好，组织边界会被重新定义。",
+          "image": "assets/speaker-placeholder.svg",
+          "liveImage": "assets/live-placeholder.svg",
+          "links": [
+            {
+              "label": "看回放",
+              "url": "#video"
+            }
+          ]
+        },
+        {
+          "name": "嘉宾 C",
+          "role": "传统企业经营者",
+          "topic": "把 AI 放进真实业务现场",
+          "quote": "能持续运行的改变，通常从一个具体的小问题开始。",
+          "image": "assets/speaker-placeholder.svg",
+          "liveImage": "assets/live-placeholder.svg",
+          "links": [
+            {
+              "label": "看回放",
+              "url": "#video"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "type": "works",
+      "number": "06",
+      "label": "台下",
+      "title": "让作品继续在线，而不是在活动结束时消失",
+      "lede": "亮着的卡片可以直接进入作品；没有 URL 的项目会自动显示为暂未开放。",
+      "featured": [
+        {
+          "award": "全场最佳作品",
+          "name": "示例项目 Alpha",
+          "url": "#next"
+        },
+        {
+          "award": "最受欢迎作品",
+          "name": "示例项目 Beta"
+        },
+        {
+          "award": "最具想象力作品",
+          "name": "示例项目 Gamma",
+          "url": "#next"
+        }
+      ],
+      "items": [
+        {
+          "name": "个人管理工作台",
+          "category": "超级个体",
+          "url": "#next"
+        },
+        {
+          "name": "AI 销售助手",
+          "category": "AI 经营"
+        },
+        {
+          "name": "内容研究系统",
+          "category": "AI 营销",
+          "url": "#next"
+        },
+        {
+          "name": "会议行动看板",
+          "category": "效率工具",
+          "url": "#next"
+        },
+        {
+          "name": "智能学习计划",
+          "category": "教育"
+        },
+        {
+          "name": "行业知识助手",
+          "category": "企业服务",
+          "url": "#next"
+        },
+        {
+          "name": "视频脚本工厂",
+          "category": "内容创作",
+          "url": "#next"
+        },
+        {
+          "name": "产品反馈雷达",
+          "category": "产品研发"
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "number": "07",
+      "label": "现场",
+      "title": "用影像证明这件事真的发生过",
+      "lede": "不要用生成图冒充现场记录；优先使用有授权的真实照片。",
+      "items": [
+        {
+          "image": "assets/gallery-placeholder.svg",
+          "caption": "共创现场",
+          "alt": "参与者围桌共创"
+        },
+        {
+          "image": "assets/gallery-placeholder.svg",
+          "caption": "作品路演",
+          "alt": "团队展示作品"
+        },
+        {
+          "image": "assets/gallery-placeholder.svg",
+          "caption": "活动合影",
+          "alt": "活动参与者合影"
+        }
+      ]
+    },
+    {
+      "id": "heartbeat",
+      "type": "story",
+      "number": "08",
+      "label": "余波",
+      "title": "散场不是结束，而是内容继续扩散的起点",
+      "lede": "使用短段落和大数字，讲清活动之后仍在发生什么。",
+      "paragraphs": [
+        "大会结束后，作品链接、现场照片、学习笔记和后续合作继续在社群里流动。",
+        "这类章节适合放社群消息量、内容发布量、后续合作数和下一场活动线索。"
+      ],
+      "highlights": [
+        {
+          "value": "860",
+          "label": "条群消息"
+        },
+        {
+          "value": "106",
+          "label": "篇自发内容"
+        },
+        {
+          "value": "24h",
+          "label": "持续讨论"
+        }
+      ]
+    }
+  ],
+  "finalCta": {
+    "eyebrow": "下一站",
+    "title": "让下一份战报，从真实发生的事情里长出来。",
+    "body": "替换这里的行动入口：报名、观看回放、进入社群或访问完整项目。",
+    "image": "assets/final-placeholder.svg",
+    "links": [
+      {
+        "label": "进入活动主页",
+        "url": "#top",
+        "primary": true
+      },
+      {
+        "label": "查看完整回放",
+        "url": "#video"
+      }
+    ]
+  }
+}

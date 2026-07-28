@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 24" role="img" aria-label="Logo placeholder">
+  <rect width="80" height="24" rx="12" fill="#af50ff"/>
+  <path d="M14 7h7l4 5-4 5h-7l4-5-4-5Z" fill="#090909"/>
+  <text x="32" y="16" fill="#090909" font-family="Arial, sans-serif" font-size="9" font-weight="700">RECAP</text>
+</svg>

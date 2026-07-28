@@ -1,0 +1,17 @@
+{
+  "name": "ember-black",
+  "tokens": {
+    "void": "#0d0907",
+    "surface": "#18110e",
+    "paper": "#fff7ed",
+    "soft": "#f2dfd1",
+    "muted": "#a88f80",
+    "accent": "#ff6236",
+    "accent-text": "#ffab88",
+    "accent-soft": "rgba(255, 98, 54, 0.24)",
+    "accent-ink": "#160805",
+    "hairline": "rgba(255, 247, 237, 0.20)",
+    "hairline-soft": "rgba(255, 247, 237, 0.09)",
+    "hero-overlay": "linear-gradient(180deg, rgba(13,9,7,.08), rgba(13,9,7,.42) 42%, rgba(13,9,7,.98))"
+  }
+}

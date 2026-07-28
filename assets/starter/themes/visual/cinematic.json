@@ -1,0 +1,19 @@
+{
+  "name": "cinematic",
+  "tokens": {
+    "font-body": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"HarmonyOS Sans SC\", sans-serif",
+    "font-display": "Georgia, \"Times New Roman\", \"Songti SC\", \"STSong\", serif",
+    "font-accent": "Georgia, \"Times New Roman\", \"Songti SC\", serif",
+    "font-mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "display-weight": "400",
+    "heading-weight": "400",
+    "max-width": "1280px",
+    "gutter": "clamp(20px, 5vw, 70px)",
+    "section-space": "clamp(88px, 11vw, 150px)",
+    "card-radius": "30px",
+    "small-radius": "18px",
+    "image-radius": "28px",
+    "card-padding": "30px",
+    "grid-opacity": "0"
+  }
+}

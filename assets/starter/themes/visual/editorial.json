@@ -1,0 +1,19 @@
+{
+  "name": "editorial",
+  "tokens": {
+    "font-body": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"HarmonyOS Sans SC\", \"Microsoft YaHei\", sans-serif",
+    "font-display": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"HarmonyOS Sans SC\", sans-serif",
+    "font-accent": "Georgia, \"Times New Roman\", \"Songti SC\", serif",
+    "font-mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "display-weight": "300",
+    "heading-weight": "500",
+    "max-width": "1200px",
+    "gutter": "clamp(20px, 5vw, 64px)",
+    "section-space": "clamp(76px, 9.5vw, 120px)",
+    "card-radius": "19px",
+    "small-radius": "12px",
+    "image-radius": "18px",
+    "card-padding": "24px",
+    "grid-opacity": "0"
+  }
+}
