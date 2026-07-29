@@ -167,8 +167,29 @@ footer p { color: var(--muted); }
 footer a { border-bottom: 1px solid; }
 
 @media (max-width: 900px) {
-  .topbar { grid-template-columns: 1fr auto; }
-  .topbar nav { display: none; }
+  .topbar {
+    height: auto;
+    min-height: 112px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 62px auto;
+    align-content: start;
+  }
+  .topbar .wordmark { grid-column: 1; grid-row: 1; }
+  .topbar nav {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    justify-self: stretch;
+    gap: 24px;
+    margin-right: 0;
+    padding: 0 0 14px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .topbar nav::-webkit-scrollbar { display: none; }
+  .topbar > p { grid-column: 2; grid-row: 1; }
   .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 80px; }
   .hero-stats { margin-top: 30px; }
   .workspace, .listed-directory, .method { padding: 78px 20px; }
@@ -187,8 +208,8 @@ footer a { border-bottom: 1px solid; }
 }
 
 @media (max-width: 600px) {
-  .topbar { height: 70px; padding: 0 16px; }
-  .topbar > p { display: none; }
+  .topbar { min-height: 112px; padding: 0 16px; }
+  .topbar > p { display: block; white-space: nowrap; font-size: 9px; }
   .hero { padding: 70px 20px 50px; background-size: 48px 48px; }
   .hero h1 { font-size: 46px; }
   .hero-stats { grid-template-columns: 1fr 1fr; }

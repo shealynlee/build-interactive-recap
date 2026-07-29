@@ -67,12 +67,7 @@
     .map(([name]) => name);
   const stageOf = key => stages.find(stage => stage.key === key);
   const pct = (n, total) => total ? Math.round(n / total * 100) : 0;
-  const listedCompanies = companies.filter(company => company.stage === "listed").map(company => ({
-    ...company,
-    listedStatus: company.entries.some(entry => listedKind(entry["最新融资轮次"]) === "listed-direct")
-      ? "listed-direct"
-      : "listed-parent"
-  }));
+  const listedCompanies = companies;
   const listedState = { filtered: [...listedCompanies] };
 
   function getFiltered() {
@@ -208,10 +203,10 @@
         : `默认展示 <strong id="listedResultCount">${visibleCompanies.length}</strong> 家，共 ${listedCompanies.length} 家；搜索或筛选可查看其余企业`;
       $("#listedCompanyGrid").innerHTML = visibleCompanies.map(company => `
         <button class="listed-company-card" type="button" data-listed-company="${esc(company["公司名称"])}">
-          <span class="listed-card-code">${company.listedStatus === "listed-direct" ? "PUBLIC" : "SUBSIDIARY"}</span>
+          <span class="listed-card-code">${esc(stageOf(company.stage).label.toUpperCase())}</span>
           <h3>${esc(company["公司名称"])}</h3>
           <p>${esc(company["主营业务信息"] || "暂无业务信息")}</p>
-          <div><span>${company.listedStatus === "listed-direct" ? "直接上市" : "上市公司旗下"}</span><span>${esc(company["细分领域"])}</span><span>${esc(company.city)}</span></div>
+          <div><span>${esc(stageOf(company.stage).label)}</span><span>${esc(company["细分领域"])}</span><span>${esc(company.city)}</span></div>
           <b>↗</b>
         </button>`).join("");
       $("#listedEmpty").hidden = listedState.filtered.length !== 0;
@@ -232,7 +227,7 @@
           (!industry || company["行业分类"] === industry) &&
           (!field || company["细分领域"] === field) &&
           (!city || company.city === city) &&
-          (!status || company.listedStatus === status);
+          (!status || company.stage === status);
       });
       renderDirectory();
     };

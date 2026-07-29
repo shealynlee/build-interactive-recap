@@ -747,7 +747,27 @@ dialog::backdrop { background: #050406dd; backdrop-filter: blur(8px); }
 }
 
 @media (max-width: 900px) {
-  .site-header { grid-template-columns: 1fr auto; } nav { display: none; }
+  .site-header {
+    height: auto;
+    min-height: 112px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 62px auto;
+    align-content: start;
+  }
+  .site-header .brand { grid-column: 1; grid-row: 1; }
+  .site-header nav {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    gap: 24px;
+    padding: 0 0 14px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .site-header nav::-webkit-scrollbar { display: none; }
+  .site-header .data-stamp { grid-column: 2; grid-row: 1; }
   .hero { min-height: 760px; height: auto; grid-template-columns: 1fr; padding-top: 130px; }
   .hero-orbit { width: min(580px, 90vw); justify-self: center; margin-top: -15px; }
   .hero-foot { display: none; }
@@ -804,8 +824,8 @@ dialog::backdrop { background: #050406dd; backdrop-filter: blur(8px); }
   footer { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 580px) {
-  .site-header { height: 70px; }
-  .data-stamp { display: none; }
+  .site-header { min-height: 112px; }
+  .data-stamp { display: block; white-space: nowrap; font-size: 9px; }
   .hero { min-height: 700px; padding: 110px 22px 50px; }
   h1 { font-size: 61px; }
   .lede { font-size: 14px; }
