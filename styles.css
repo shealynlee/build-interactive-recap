@@ -760,7 +760,9 @@ dialog::backdrop { background: #050406dd; backdrop-filter: blur(8px); }
     grid-column: 1 / -1;
     grid-row: 2;
     width: 100%;
+    justify-self: stretch;
     gap: 24px;
+    margin-right: 0;
     padding: 0 0 14px;
     overflow-x: auto;
     white-space: nowrap;
